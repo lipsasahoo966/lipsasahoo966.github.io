@@ -1,15 +1,21 @@
-﻿:root {
-  --bg: #23150f;
-  --bg-accent: #3b2117;
-  --surface: #4a2d21;
-  --surface-soft: #5b3626;
-  --cream: #f6e8d7;
-  --text: #fff4e8;
-  --muted: #e0cbb3;
-  --brand: #ffbb77;
-  --brand-dark: #3f261a;
-  --card-border: rgba(255, 231, 208, 0.2);
+:root {
+  --bg: #4b3621;
+  --bg-accent: #4b3621;
+  --surface: #f5e6d3;
+  --surface-soft: #f5e6d3;
+  --cream: #f5e6d3;
+  --text: #f5e6d3;
+  --brand: #f5e6d3;
+  --muted: #d4c4b0;
+  --brand-dark: #4b3621;
+  --card-border: rgba(75, 54, 33, 0.3);
   --max: 1120px;
+}
+
+@font-face {
+  font-family: "Relationship Of Mélodrame";
+  src: local("Relationship Of Mélodrame");
+  font-display: swap;
 }
 
 * {
@@ -22,9 +28,9 @@ html {
 
 body {
   margin: 0;
-  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  background: radial-gradient(circle at 15% 0%, #5e3323 0%, var(--bg) 34%),
-    radial-gradient(circle at 100% 100%, #2f1b14 0%, var(--bg) 45%);
+  font-family: "Relationship Of Mélodrame", "Montserrat", "Helvetica Neue", Arial,
+    sans-serif;
+  background: var(--bg);
   color: var(--text);
   line-height: 1.6;
 }
@@ -55,8 +61,8 @@ body {
   top: 0;
   z-index: 100;
   backdrop-filter: blur(10px);
-  background: rgba(31, 18, 13, 0.78);
-  border-bottom: 1px solid rgba(255, 220, 185, 0.16);
+  background: #4b3621;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .nav {
@@ -67,11 +73,12 @@ body {
 }
 
 .brand {
-  color: var(--cream);
+  color: #ffffff;
   text-decoration: none;
   font-weight: 800;
   letter-spacing: 0.2px;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Relationship Of Mélodrame", "Montserrat", "Helvetica Neue", Arial,
+    sans-serif;
   font-size: 1.3rem;
 }
 
@@ -84,13 +91,13 @@ body {
 }
 
 .nav-links a {
-  color: var(--muted);
+  color: #e6d8c8;
   text-decoration: none;
   font-weight: 500;
 }
 
 .nav-links a:hover {
-  color: var(--text);
+  color: #f5e6d3;
 }
 
 .nav-toggle {
@@ -126,8 +133,9 @@ body {
 }
 
 h1 {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(2.3rem, 6.7vw, 4.3rem);
+  font-family: "Relationship Of Mélodrame", "Montserrat", "Helvetica Neue", Arial,
+    sans-serif;
+  font-size: clamp(1.5rem, 3.8vw, 2.8rem);
   line-height: 1.1;
   margin: 0 0 0.9rem;
 }
@@ -152,9 +160,9 @@ h1 {
 }
 
 .hero-meta span {
-  border: 1px solid rgba(255, 230, 198, 0.24);
-  background: rgba(255, 218, 167, 0.08);
-  color: var(--cream);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: #4b3621;
+  color: #ffffff;
   border-radius: 999px;
   padding: 0.24rem 0.62rem;
   font-size: 0.85rem;
@@ -162,25 +170,28 @@ h1 {
 
 .hero-copy,
 .hero-card {
-  background: linear-gradient(180deg, var(--surface), var(--surface-soft));
+  background: #4b3621;
   border: 1px solid var(--card-border);
   border-radius: 24px;
   padding: 1.4rem;
-  box-shadow: 0 24px 50px rgba(10, 5, 3, 0.32);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: none;
+  transition: none;
 }
 
 .hero-card {
-  background: linear-gradient(180deg, #6d402b, #4d2d21);
+  background: #ffffff;
+  border: 1px solid #d4c4b0;
+  color: #4b3621;
 }
 
 .profile-photo {
-  width: 100%;
-  max-height: 320px;
+  width: 170px;
+  height: 170px;
   object-fit: cover;
-  border-radius: 16px;
-  border: 1px solid rgba(255, 239, 220, 0.35);
-  margin-bottom: 0.9rem;
+  border-radius: 50%;
+  border: 1px solid rgba(101, 138, 204, 0.6);
+  margin: 0 auto 0.9rem;
+  display: block;
 }
 
 .hero-card-title {
@@ -193,17 +204,19 @@ h1 {
 }
 
 .hero-card h2 {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Relationship Of Mélodrame", "Montserrat", "Helvetica Neue", Arial,
+    sans-serif;
   margin: 0.25rem 0 0.9rem;
 }
 
 .hero-card ul {
   margin: 0 0 1rem;
   padding-left: 1.1rem;
+  font-weight: 700;
 }
 
 .hero-card a {
-  color: var(--cream);
+  color: #4b3621;
 }
 
 .btn {
@@ -211,31 +224,33 @@ h1 {
   padding: 0.72rem 1.2rem;
   border-radius: 999px;
   font-weight: 600;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  transition: none;
 }
 
 .btn:hover {
-  transform: translateY(-1px);
-  opacity: 0.95;
+  transform: none;
+  opacity: 1;
 }
 
 .hero-copy:hover,
 .hero-card:hover,
 .card:hover,
 .feature-strip article:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 28px 52px rgba(10, 5, 3, 0.36);
-  border-color: rgba(255, 235, 211, 0.33);
+  transform: none;
+  box-shadow: none;
+  border-color: inherit;
 }
 
 .btn-primary {
-  background: linear-gradient(140deg, #ffc78f, #f2a15f);
-  color: var(--brand-dark);
+  background: #ffffff;
+  color: #4b3621;
+  border: 1px solid #d4c4b0;
 }
 
 .btn-secondary {
-  border: 1px solid rgba(255, 238, 218, 0.3);
-  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+  background: #4b3621;
 }
 
 .section {
@@ -249,11 +264,12 @@ h1 {
 }
 
 .feature-strip article {
-  background: rgba(253, 212, 166, 0.08);
-  border: 1px solid rgba(255, 229, 201, 0.16);
+  background: #ffffff;
+  border: 1px solid #d4c4b0;
   border-radius: 18px;
   padding: 1rem 1.1rem;
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  transition: none;
+  color: #4b3621;
 }
 
 .feature-label {
@@ -261,7 +277,7 @@ h1 {
   font-size: 0.78rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: #8b6914;
 }
 
 .feature-strip h3 {
@@ -274,7 +290,8 @@ h1 {
 }
 
 h2 {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Relationship Of Mélodrame", "Montserrat", "Helvetica Neue", Arial,
+    sans-serif;
   font-size: 2rem;
   margin: 0;
 }
@@ -293,12 +310,14 @@ h2 {
 }
 
 .card {
-  background: linear-gradient(180deg, #553324, #48291d);
+  background: #ffffff;
   border: 1px solid var(--card-border);
   border-radius: 20px;
   padding: 1.1rem 1.2rem;
-  box-shadow: 0 14px 34px rgba(7, 2, 0, 0.3);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: none;
+  transition: none;
+  color: #4b3621;
+  border-color: #d4c4b0;
 }
 
 .card h3 {
@@ -306,7 +325,7 @@ h2 {
 }
 
 .card a {
-  color: #ffd4a5;
+  color: #4b3621;
   text-decoration: none;
 }
 
@@ -325,11 +344,11 @@ h2 {
 }
 
 .chips span {
-  border: 1px solid rgba(255, 228, 198, 0.24);
+  border: 1px solid #d4c4b0;
   border-radius: 999px;
   padding: 0.4rem 0.8rem;
-  color: var(--cream);
-  background: rgba(255, 214, 167, 0.08);
+  color: #4b3621;
+  background: #ffffff;
 }
 
 .contact-links {
@@ -339,13 +358,13 @@ h2 {
 }
 
 .contact-links a {
-  color: #ffd4a5;
+  color: #ffffff;
   text-decoration: none;
 }
 
 a,
 button {
-  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+  transition: none;
 }
 
 a:focus-visible,
@@ -356,10 +375,10 @@ button:focus-visible {
 }
 
 .site-footer {
-  border-top: 1px solid rgba(255, 222, 189, 0.16);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
   padding: 1.3rem 0;
   margin-top: 2rem;
-  color: var(--muted);
+  color: #ffffff;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -393,8 +412,8 @@ button:focus-visible {
     top: 72px;
     right: 4%;
     width: min(240px, 92vw);
-    background: rgba(35, 21, 15, 0.97);
-    border: 1px solid rgba(255, 225, 190, 0.16);
+    background: #4b3621;
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 12px;
     flex-direction: column;
     padding: 0.9rem;
